@@ -1,0 +1,33 @@
+# Environment variables
+.**v
+.env.*
+!.**v.example
+
+# Python
+__pycache**/
+*.pyc
+.**nv/
+venv/
+**v/
+
+# Conda
+cond**env/
+
+# IDE**vscode/
+
+# Logs**.log
+
+# Healthcare data (if**tored**n these**olders)
+data/
+uploads/
+patient_re**rds**
+# Local**atabases
+*.db
+*.sqlite
+**sqlite3
+
+# Local**ector stores
+ch**ma_db/
+fa**s_index/
+
+# Cache**cache**
